@@ -1,8 +1,16 @@
-# React + Vite
+# House plant store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small online plant shop built with React, Vite, React Router and Redux Toolkit. It has three pages:
 
-Currently, two official plugins are available:
+- a landing page
+- a product list of house plants grouped by category (indoor and succulents: Monstera, snake plant, aloe vera and others)
+- a shopping cart
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Adding a plant puts it in a Redux cart slice that tracks each item's quantity, the total number of items and the total price. In the cart you can change quantities or remove plants, and the header shows the item count.
+
+## Running it
+
+```bash
+npm install
+npm run dev
+```
